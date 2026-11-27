@@ -2,28 +2,29 @@
 
 Aplicação full-stack desenvolvida para organizar e acompanhar candidaturas a vagas de emprego, centralizando status dos processos seletivos e os currículos enviados em cada aplicação.
 
-## Status do Projeto & Colaboração
+## Status do Projeto & Mentoria Técnica
 
-Este projeto está sendo desenvolvido em parceria com um amigo, seguindo fluxo de branches e revisão de código via **Pull Request (PR)** antes da merge final na branch `main`.
+Este projeto está sendo desenvolvido com o apoio e mentoria técnica de um amigo e desenvolvedor experiente, que atua há anos no mercado de tecnologia, auxiliando na revisão de arquitetura, boas práticas de código e fluxo profissional de versionamento.
 
-* **Situação atual:** O fluxo principal de candidaturas e upload/vinculação de currículos está em fase de validação/testes, com **Pull Request aberto aguardando review e aprovação** para subir à `main`.
+* **Fluxo de desenvolvimento:** As novas funcionalidades passam por revisão de código (*Code Review*) via **Pull Request (PR)** antes da integração à branch `main`.
+* **Situação atual:** O fluxo principal de candidaturas e upload/vinculação de currículos está finalizado em branch de desenvolvimento, com **Pull Request aberto aguardando avaliação e aprovação** para subir para a `main`.
 
 ## Funcionalidades Principais
 
 * **Gestão de Candidaturas:** Cadastro e acompanhamento de vagas (empresa, cargo, link, data, observações e status como *Análise*, *Contratado* e *Reprovado*).
 * **Gestão de Currículos:** Envio de currículos (ex.: PDF) e vinculação direta às candidaturas para manter o histórico exato de qual versão foi enviada para cada vaga.
-* **Análise / Avaliação de Currículo com Mais Desempenho Positivo:** Permite comparar quais currículos acumulam mais retornos/resultados positivos nas candidaturas vinculadas, ajudando a identificar qual versão performa melhor no mercado.
+* **Análise de Desempenho de Currículos:** Permite avaliar quais currículos acumulam mais resultados e retornos positivos nas candidaturas vinculadas, ajudando a identificar qual versão performa melhor nos processos seletivos.
 
 ## Por que criei pensando na avaliação do currículo com mais desempenho positivo?
 
-Ao aplicar para várias vagas ao mesmo tempo, é comum ajustar palavras-chave, projetos ou formatação do currículo sem ter clareza objetiva de qual versão realmente gera mais respostas e avanços. Criei essa lógica pensando em transformar o acompanhamento de vagas em **decisão baseada em dados**: em vez de "achar" que um currículo está bom, você consegue enxergar qual versão tem maior desempenho positivo e priorizá-la nas próximas candidaturas.
+Ao aplicar para várias vagas ao mesmo tempo, é comum ajustar palavras-chave, projetos ou estrutura do currículo sem ter clareza objetiva de qual versão realmente gera mais respostas e avanços. Criei essa funcionalidade pensando em transformar o acompanhamento de candidaturas em **decisão baseada em dados**: em vez de depender apenas de percepção, é possível medir qual versão apresenta maior taxa de retorno positivo e priorizá-la nas próximas aplicações.
 
 ## Como Usar
 
-### 1. Como usar a funcionalidade de Currículo com Mais Desempenho Positivo
-1. Cadastre ou envie suas versões de currículo na área de currículos da aplicação.
-2. Ao registrar uma candidatura, **vincule o currículo específico** utilizado naquela vaga e atualize o **status** conforme o processo evolui.
-3. Na visualização/avaliação de desempenho dos currículos, observe quais arquivos concentram mais resultados positivos (como avanços/aprovações em relação ao total de envios) para decidir qual versão usar ou refinar.
+### 1. Como usar a avaliação de Currículo com Mais Desempenho Positivo
+1. Cadastre ou envie suas diferentes versões de currículo na área de currículos da aplicação.
+2. Ao registrar uma candidatura, **vincule o currículo específico** utilizado naquela vaga e atualize o **status** conforme o avanço do processo seletivo.
+3. Na avaliação de desempenho dos currículos, acompanhe quais arquivos concentram mais retornos positivos em relação ao total de candidaturas vinculadas para decidir qual versão utilizar ou aprimorar.
 
 ### 2. Como rodar o projeto localmente
 
